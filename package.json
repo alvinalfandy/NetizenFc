@@ -1,0 +1,31 @@
+{
+  "name": "netizen-fc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NETIZEN FC - simulasi sepak bola multiplayer interaktif untuk TikTok LIVE",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node --disable-warning=ExperimentalWarning dist/server/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:browser": "node scripts/browser-check.mjs",
+    "sim": "tsx scripts/sim-report.ts",
+    "bench": "node scripts/benchmark.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
