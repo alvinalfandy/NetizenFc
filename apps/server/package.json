@@ -1,0 +1,1 @@
+{ "name": "@nfc/server", "version": "0.1.0", "private": true, "type": "module", "dependencies": { "@nfc/shared": "*", "@nfc/match-engine": "*", "@nfc/league-system": "*", "@nfc/career-system": "*", "@nfc/transfer-system": "*", "@nfc/commentary": "*", "@nfc/chat-adapter": "*", "@nfc/database": "*", "ws": "8.23.4" }, "devDependencies": { "@types/ws": "*" } }
