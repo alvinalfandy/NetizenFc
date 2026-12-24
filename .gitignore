@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+runtime/
+logs/
+*.log
+.env
+.DS_Store
+Thumbs.db
+test-results/
+artifacts/
+scripts/_*.ts
