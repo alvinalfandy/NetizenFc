@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" type="image/svg+xml" href="/assets/ui/logo-mark.svg" />
+<title>NETIZEN FC</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; background: #070f1f; color: #f4f8ff; font: 18px/1.45 "Segoe UI", system-ui, sans-serif; display: grid; align-content: center; justify-content: center; padding: 32px 20px; }
+  main { width: min(860px, 100%); }
+  img { height: 96px; max-width: 100%; margin-left: -8px; }
+  p { color: #a9bddc; margin: 6px 0 30px; }
+  a { display: grid; grid-template-columns: 250px 1fr; gap: 20px; align-items: baseline; padding: 20px 26px 22px; background: #0f1d38; color: inherit; text-decoration: none; margin-bottom: 8px; clip-path: polygon(0 0, 100% 0, calc(100% - 20px) 100%, 0 100%); }
+  a:hover { background: #18305c; }
+  a:focus-visible { outline: 3px solid #1df27a; outline-offset: -5px; }
+  a b { font-size: 25px; font-weight: 800; }
+  a:first-of-type { background: #1df27a; color: #070f1f; }
+  a:first-of-type span { color: #0b3a20; }
+  a span { color: #a9bddc; }
+  dl { margin-top: 28px; color: #a9bddc; font-size: 16px; }
+  dt { font-weight: 700; color: #f4f8ff; }
+  code { font: 15px Consolas, monospace; color: #1df27a; overflow-wrap: anywhere; }
+  @media (max-width: 640px) { a { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+</head>
+<body>
+<main>
+  <img src="/assets/ui/logo-full.svg" alt="NETIZEN FC" />
+  <p>Dari Kolom Komentar Menjadi Legenda</p>
+  <a href="/broadcast/"><b>Layar siaran</b><span>Pertandingan yang ditonton penonton, potret 9:16</span></a>
+  <a href="/admin/"><b>Dashboard admin</b><span>Kendali laga, pemain, klub, liga, dan pengaturan</span></a>
+  <a href="/admin/#/chat"><b>Simulator chat</b><span>Kirim komentar buatan seperti !join ST</span></a>
+  <a href="/admin/#/statistik"><b>Statistik laga</b><span>Angka laga yang sedang berjalan dan riwayatnya</span></a>
+  <dl>
+    <dt>Untuk OBS</dt>
+    <dd>Tambahkan Browser Source 1080 x 1920 dengan alamat <code>http://localhost:4310/broadcast/?obs=1</code></dd>
+  </dl>
+</main>
+</body>
+</html>
