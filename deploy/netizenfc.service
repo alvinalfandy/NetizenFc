@@ -1,0 +1,24 @@
+# Server permainan. Pasang ke /etc/systemd/system/netizenfc.service
+[Unit]
+Description=NETIZEN FC, server permainan
+After=network.target
+
+[Service]
+User=netizenfc
+WorkingDirectory=/opt/netizen-fc
+Environment=NODE_ENV=production
+Environment=NFC_HOST=127.0.0.1
+Environment=NFC_DATA_DIR=/var/lib/netizenfc
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning dist/server/index.js
+# Kode 75 berarti dunia baru dibuat lewat reset dan server minta dimulai ulang.
+Restart=always
+RestartSec=2
+TimeoutStopSec=15
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+StateDirectory=netizenfc
+
+[Install]
+WantedBy=multi-user.target

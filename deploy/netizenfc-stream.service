@@ -1,0 +1,18 @@
+# Layar siaran ke RTMP. Pasang ke /etc/systemd/system/netizenfc-stream.service
+[Unit]
+Description=NETIZEN FC, siaran video
+After=netizenfc.service
+Requires=netizenfc.service
+
+[Service]
+User=netizenfc
+WorkingDirectory=/opt/netizen-fc
+# Berisi NFC_RTMP_URL=rtmp://... Pemilik root, izin 600. Jangan pernah masuk ke Git.
+EnvironmentFile=/etc/netizenfc/stream.env
+Environment=NFC_W=720 NFC_H=1280 NFC_FPS=30
+ExecStart=/opt/netizen-fc/deploy/stream.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
